@@ -41,7 +41,7 @@ asciidoctor-vscode                                                            3.
 asm                                                                           UNKNOWN                               java-archive                     
 assertj-core                                                                  4.0.0-M1                              java-archive    (+1 duplicate)   
 assertj-swing                                                                 3.17.1                                java-archive    (+1 duplicate)   
-at-spi2-core                                                                  2.62.1-1                              alpm                             
+at-spi2-core                                                                  2.62.2-1                              alpm                             
 attr                                                                          2.6.0-1                               alpm                             
 attrs                                                                         26.1.0                                python                           
 audit                                                                         4.2.1-1                               alpm                             
@@ -95,7 +95,6 @@ commons-lang3                                                                 3.
 commons-logging                                                               1.4.0                                 java-archive                     
 commons-text                                                                  1.15.0                                java-archive                     
 compatibility                                                                 UNKNOWN                               java-archive                     
-connectrpc.com/connect                                                        v1.19.1                               go-module                        
 containerd                                                                    2.4.2-1                               alpm                             
 core                                                                          0.3.0                                 java-archive                     
 core                                                                          1.11.0                                java-archive                     
@@ -107,10 +106,10 @@ cpio                                                                          2.
 cpp                                                                           10.0.0                                npm                              
 cppdap                                                                        1.58.0-3                              alpm                             
 cryptography                                                                  50.0.2                                python                           
-cryptsetup                                                                    2.8.8-2                               alpm                             
+cryptsetup                                                                    2.8.9-1                               alpm                             
 csharp                                                                        10.0.0                                npm                              
 css                                                                           10.0.0                                npm                              
-cups                                                                          2:2.4.20-1                            alpm                             
+cups                                                                          2:2.4.20-2                            alpm                             
 cups-filters                                                                  2.0.1-3                               alpm                             
 curl                                                                          8.23.0-2                              alpm                             
 cyphar.com/go-pathrs                                                          v0.2.6                                go-module                        
@@ -137,8 +136,8 @@ distlib                                                                       0.
 distro                                                                        1.9.0                                 python                           
 dnspython                                                                     2.9.2                                 python                           
 docker                                                                        10.0.0                                npm                              
-docker                                                                        1:29.10.0-1                           alpm                             
-docker-compose                                                                5.8.0-1                               alpm                             
+docker                                                                        1:29.10.1-1                           alpm                             
+docker-compose                                                                5.8.1-1                               alpm                             
 dotenv                                                                        10.0.0                                npm                              
 duktape                                                                       2.7.0-7                               alpm                             
 dunst                                                                         1.13.2-3                              alpm                             
@@ -167,7 +166,7 @@ filesystem                                                                    20
 findutils                                                                     4.11.0-1                              alpm                             
 flac                                                                          1.5.0-1                               alpm                             
 flac-libs                                                                     1.3.2-9.el8_8.1                       rpm                              
-flex                                                                          2.7.1-1                               alpm                             
+flex                                                                          2.7.9-1                               alpm                             
 fontconfig                                                                    2:2.18.4-1                            alpm                             
 foot                                                                          1.28.0-2                              alpm                             
 forms                                                                         1.1-preview 2006-05-04 11:55:37       java-archive                     
@@ -237,7 +236,7 @@ github.com/containers/ocicrypt                                                v1
 github.com/coreos/go-systemd/v22                                              v22.7.0                               go-module       (+3 duplicates)  
 github.com/cyphar/filepath-securejoin                                         v0.7.0                                go-module       (+1 duplicate)   
 github.com/distribution/reference                                             v0.6.0                                go-module       (+3 duplicates)  
-github.com/docker/cli                                                         v29.10.0+incompatible                 go-module                        
+github.com/docker/cli                                                         v29.10.1+incompatible                 go-module                        
 github.com/docker/cli-docs-tool                                               v0.11.0                               go-module                        
 github.com/docker/cli/cmd/docker                                              UNKNOWN                               go-module                        
 github.com/docker/compose/v5                                                  UNKNOWN                               go-module                        
@@ -246,8 +245,8 @@ github.com/docker/go-connections                                              v0
 github.com/docker/go-events                                                   v0.1.0                                go-module                        
 github.com/docker/go-metrics                                                  v0.1.0                                go-module       (+1 duplicate)   
 github.com/docker/go-units                                                    v0.5.0                                go-module       (+4 duplicates)  
-github.com/docker/secrets-engine/client                                       v0.2.2                                go-module                        
-github.com/docker/secrets-engine/x                                            v0.8.5                                go-module                        
+github.com/docker/secrets-engine/client                                       v1.0.0                                go-module                        
+github.com/docker/secrets-engine/secrets                                      v1.0.0                                go-module                        
 github.com/eiannone/keyboard                                                  v0.0.0-20220611211555-0d226195f203    go-module                        
 github.com/emicklei/go-restful/v3                                             v3.13.0                               go-module                        
 github.com/erofs/go-erofs                                                     v0.3.1                                go-module       (+1 duplicate)   
@@ -273,10 +272,11 @@ github.com/hashicorp/go-version                                               v1
 github.com/in-toto/attestation                                                v1.2.0                                go-module                        
 github.com/in-toto/in-toto-golang                                             v0.11.0                               go-module                        
 github.com/intel/goresctrl                                                    v0.13.0                               go-module       (+1 duplicate)   
-github.com/klauspost/compress                                                 v1.20.0                               go-module       (+3 duplicates)  
+github.com/klauspost/compress                                                 v1.20.0                               go-module       (+2 duplicates)  
+github.com/klauspost/compress                                                 v1.20.5                               go-module                        
 github.com/knqyf263/go-plugin                                                 v0.9.0                                go-module                        
 github.com/mattn/go-runewidth                                                 v0.0.31                               go-module                        
-github.com/mattn/go-shellwords                                                v1.0.16                               go-module                        
+github.com/mattn/go-shellwords                                                v1.0.17                               go-module                        
 github.com/mdlayher/socket                                                    v0.6.0                                go-module       (+2 duplicates)  
 github.com/mdlayher/vsock                                                     v1.3.0                                go-module       (+2 duplicates)  
 github.com/miekg/pkcs11                                                       v1.1.2                                go-module                        
@@ -345,7 +345,7 @@ github.com/vishvananda/netns                                                  v0
 github.com/x448/float16                                                       v0.8.4                                go-module       (+1 duplicate)   
 github.com/xhit/go-str2duration/v2                                            v2.1.0                                go-module                        
 glib-networking                                                               1:2.90.1-1                            alpm                             
-glib2                                                                         2.90.1-1                              alpm                             
+glib2                                                                         2.90.2-1                              alpm                             
 glibc                                                                         2.44+r78+gfcfb867c58ab-1              alpm                             
 glibc-locales                                                                 2.44+r78+gfcfb867c58ab-1              alpm                             
 glycin                                                                        2.2.6-2                               alpm                             
@@ -378,7 +378,7 @@ gobject-introspection                                                         1.
 gobject-introspection-runtime                                                 1.86.0-2                              alpm                             
 golang.org/x/crypto                                                           v0.56.0                               go-module                        
 golang.org/x/crypto                                                           v0.57.0                               go-module                        
-golang.org/x/mod                                                              v0.41.0                               go-module       (+1 duplicate)   
+golang.org/x/mod                                                              v0.41.0                               go-module                        
 golang.org/x/net                                                              v0.55.0                               go-module                        
 golang.org/x/net                                                              v0.58.0                               go-module       (+3 duplicates)  
 golang.org/x/net                                                              v0.60.0                               go-module                        
@@ -401,7 +401,7 @@ gopkg.in/inf.v0                                                               v0
 gopkg.in/ini.v1                                                               v1.67.3                               go-module                        
 gotest.tools/v3                                                               v3.5.2                                go-module                        
 gperftools                                                                    2.19.3-1                              alpm                             
-gpgme                                                                         2.2.0-1                               alpm                             
+gpgme                                                                         2.3.1-1                               alpm                             
 gpgmepp                                                                       2.2.0-1                               alpm                             
 gradle-wrapper                                                                2.10                                  java-archive                     
 graphite                                                                      1:1.3.15-1                            alpm                             
@@ -415,7 +415,7 @@ gsm                                                                           1.
 gson                                                                          2.14.0                                java-archive                     
 gtest                                                                         1.18.0-1                              alpm                             
 gtk-layer-shell                                                               0.10.1-1                              alpm                             
-gtk-update-icon-cache                                                         1:4.24.1-1                            alpm                             
+gtk-update-icon-cache                                                         1:4.24.2-1                            alpm                             
 gtk3                                                                          1:3.24.52-2                           alpm                             
 guava                                                                         1.11.0-intellij-1                     java-archive                     
 guile                                                                         3.0.11-1                              alpm                             
@@ -423,7 +423,7 @@ gvfs                                                                          1.
 gzip                                                                          1.15-1                                alpm                             
 h11                                                                           0.16.0                                python                           
 handlebars                                                                    10.0.0                                npm                              
-harfbuzz                                                                      15.1.0-1                              alpm                             
+harfbuzz                                                                      15.2.0-1                              alpm                             
 hash4j                                                                        UNKNOWN                               java-archive                     
 hcl                                                                           0.6.0                                 npm                              
 hicolor-icon-theme                                                            0.18-1                                alpm                             
@@ -434,7 +434,7 @@ html                                                                          10
 http-client                                                                   3.1                                   java-archive                     
 httpcore                                                                      1.0.9                                 python                           
 httptools                                                                     0.9.0                                 python                           
-httpx                                                                         0.28.1                                python                           
+httpx                                                                         0.29.0                                python                           
 hwdata                                                                        0.412-1                               alpm                             
 iana-etc                                                                      20260617-1                            alpm                             
 icu                                                                           78.3-1                                alpm                             
@@ -524,7 +524,7 @@ kconfig-lang                                                                  1.
 kernel.org/pub/linux/libs/security/libcap/cap                                 v1.2.78                               go-module                        
 kernel.org/pub/linux/libs/security/libcap/psx                                 v1.2.78                               go-module                        
 keyutils                                                                      1.6.3-4                               alpm                             
-kmod                                                                          34.3-2                                alpm                             
+kmod                                                                          34.4-1                                alpm                             
 kotlin                                                                        0.0.1                                 npm                              
 kotlin                                                                        1.66.0                                java-archive                     
 kotlin                                                                        UNKNOWN                               java-archive                     
@@ -577,7 +577,7 @@ libcdio                                                                       2.
 libcdio-paranoia                                                              10.2+2.0.2-3                          alpm                             
 libcloudproviders                                                             0.4.2-1                               alpm                             
 libcolord                                                                     1.4.8-2                               alpm                             
-libcups                                                                       2:2.4.20-1                            alpm                             
+libcups                                                                       2:2.4.20-2                            alpm                             
 libcupsfilters                                                                2.2.1.r108.g3bf18925-1                alpm                             
 libdaemon                                                                     0.14-6                                alpm                             
 libdatrie                                                                     0.2.14-1                              alpm                             
@@ -609,7 +609,7 @@ libhwasan                                                                     16
 libice                                                                        1.1.2-1                               alpm                             
 libidn2                                                                       2.3.8-1                               alpm                             
 libimagequant                                                                 4.4.1                                 UnknownPackage                   
-libinput                                                                      1.32.0-1                              alpm                             
+libinput                                                                      1.32.0-2                              alpm                             
 libisl                                                                        0.28-1                                alpm                             
 libjpeg / libjpeg-turbo                                                       3.2.0                                 UnknownPackage                   
 libjpeg-turbo                                                                 3.2.1-1                               alpm                             
@@ -649,7 +649,7 @@ libpulse                                                                      17
 libquadmath                                                                   16.2.1+r23+gd564253eb6c8-1            alpm                             
 librsvg                                                                       2:2.63.4-1                            alpm                             
 libsasl                                                                       2.1.28-6                              alpm                             
-libseccomp                                                                    2.6.0-1                               alpm                             
+libseccomp                                                                    2.6.2-1                               alpm                             
 libsecret                                                                     0.21.8.2-1                            alpm                             
 libselinux                                                                    2.9-11.el8_10                         rpm                              
 libsfdo                                                                       0.1.4-1                               alpm                             
@@ -730,7 +730,7 @@ log                                                                           10
 logging                                                                       UNKNOWN                               java-archive                     
 lsp4j                                                                         1.0.0.v20260209-1721                  java-archive                     
 lua                                                                           10.0.0                                npm                              
-lua54                                                                         5.4.9-1                               alpm                             
+lua                                                                           5.5.1-1                               alpm                             
 lz4                                                                           1.11.3                                java-archive                     
 lz4                                                                           1:1.11.1-1                            alpm                             
 lz4-java                                                                      1.11.3                                java-archive                     
@@ -742,7 +742,7 @@ make                                                                          10
 make                                                                          4.4.1-3                               alpm                             
 mako                                                                          1.4.3.dev0                            python                           
 markdown                                                                      10.0.0                                npm                              
-markdown                                                                      3.11.3                                python                           
+markdown                                                                      3.11.4                                python                           
 markdown                                                                      UNKNOWN                               java-archive                     
 markdown-math                                                                 10.0.0                                npm                              
 markupsafe                                                                    3.0.4                                 python                           
@@ -762,7 +762,7 @@ maven-resolver-transport-file                                                 1.
 maven-resolver-transport-http                                                 1.9.22                                java-archive                     
 maven-resolver-util                                                           1.9.22                                java-archive                     
 mdadm                                                                         4.6-2                                 alpm                             
-mesa                                                                          1:26.3.1-2                            alpm                             
+mesa                                                                          1:26.3.1-3                            alpm                             
 metadata                                                                      2.4.21-RC                             java-archive                     
 minlog                                                                        1.3.1                                 java-archive                     
 model                                                                         UNKNOWN                               java-archive    (+1 duplicate)   
@@ -781,7 +781,7 @@ netty-codec-compression                                                       4.
 netty-codec-protobuf                                                          4.2.18.Final                          java-archive                     
 nftables                                                                      0.1                                   python                           
 nftables                                                                      1:1.1.7-3                             alpm                             
-nginx                                                                         1.30.7-1                              alpm                             
+nginx                                                                         1.30.8-1                              alpm                             
 nginx-mod-fancyindex                                                          0.5.2-1                               alpm                             
 nginx-mod-fancyindex-debug                                                    0.5.2-1                               alpm                             
 noto-fonts                                                                    1:2026.11.01-1                        alpm                             
@@ -806,7 +806,7 @@ orc                                                                           0.
 org.eclipse.xtext.xbase.lib                                                   2.44.0                                java-archive                     
 p11-kit                                                                       0.26.6-1                              alpm                             
 packaging                                                                     26.2                                  python                           
-packaging                                                                     26.3                                  python                           
+packaging                                                                     26.4                                  python                           
 pacman                                                                        7.1.0.r9.g54d9411-4                   alpm                             
 pacman-mirrorlist                                                             20260610-1                            alpm                             
 pam                                                                           1.7.3-1                               alpm                             
@@ -820,7 +820,7 @@ pcmflux                                                                       2.
 pcre2                                                                         10.32-3.el8_6                         rpm                              
 pcre2                                                                         10.49-1                               alpm                             
 pcsclite                                                                      2.5.4-1                               alpm                             
-pdfio                                                                         1.6.6-1                               alpm                             
+pdfio                                                                         1.6.7-1                               alpm                             
 pelorus                                                                       0.2.3                                 python                           
 perl                                                                          10.0.0                                npm                              
 perl                                                                          5.44.0-1                              alpm                             
@@ -834,7 +834,7 @@ pixelflux                                                                     2.
 pixman                                                                        0.46.4-1                              alpm                             
 pkgconf                                                                       3.0.11-1                              alpm                             
 platformdirs                                                                  4.10.0                                python                           
-platformdirs                                                                  4.14.5                                python                           
+platformdirs                                                                  4.14.8                                python          (+1 duplicate)   
 plexus-utils                                                                  3.6.1                                 java-archive                     
 polkit                                                                        128-1                                 alpm                             
 poppler                                                                       26.11.0-1                             alpm                             
@@ -862,7 +862,7 @@ pydantic-core                                                                 2.
 pyee                                                                          16.1.0                                python                           
 pygments                                                                      2.20.0                                python                           
 pygobject                                                                     3.58.1                                python                           
-pylibsrtp                                                                     1.0.0                                 python                           
+pylibsrtp                                                                     1.1.0                                 python                           
 pyopenssl                                                                     26.4.0                                python                           
 pyproject-hooks                                                               1.2.0                                 python                           
 python                                                                        10.0.0                                npm                              
@@ -875,11 +875,11 @@ python-jaraco.context                                                         6.
 python-jaraco.functools                                                       4.1.0-3                               alpm                             
 python-jaraco.text                                                            4.0.0-4                               alpm                             
 python-mako                                                                   1.4.3-1                               alpm                             
-python-markdown                                                               3.11.3-1                              alpm                             
+python-markdown                                                               3.11.4-1                              alpm                             
 python-markupsafe                                                             3.0.4-1                               alpm                             
 python-more-itertools                                                         11.2.1-1                              alpm                             
-python-packaging                                                              26.3-1                                alpm                             
-python-platformdirs                                                           4.14.5-1                              alpm                             
+python-packaging                                                              26.4-1                                alpm                             
+python-platformdirs                                                           4.14.8-1                              alpm                             
 python-setuptools                                                             1:84.2.1-1                            alpm                             
 python-wheel                                                                  0.48.0-1                              alpm                             
 pythoncapi_compat                                                             UNKNOWN                               UnknownPackage                   
@@ -948,7 +948,8 @@ swing                                                                         UN
 systemd                                                                       262.2-1                               alpm                             
 systemd-libs                                                                  239-82.el8_10.19                      rpm                              
 systemd-libs                                                                  262.2-1                               alpm                             
-tags.cncf.io/container-device-interface                                       v1.1.1                                go-module       (+2 duplicates)  
+tags.cncf.io/container-device-interface                                       v1.1.1                                go-module       (+1 duplicate)   
+tags.cncf.io/container-device-interface                                       v1.1.2                                go-module                        
 tags.cncf.io/container-device-interface/specs-go                              v1.1.1                                go-module       (+1 duplicate)   
 tar                                                                           1.35-5                                alpm                             
 tdb                                                                           1.4.15-2                              alpm                             
@@ -960,7 +961,7 @@ text                                                                          UN
 tinysparql                                                                    3.12.0-1                              alpm                             
 tomli                                                                         2.4.1                                 python                           
 tomli-w                                                                       1.2.0                                 python                           
-tpm2-tss                                                                      4.2.2s-1                              alpm                             
+tpm2-tss                                                                      4.2.2s-2                              alpm                             
 truststore                                                                    0.10.4                                python                           
 twig-language-2                                                               0.9.4                                 npm                              
 typescript                                                                    10.0.0                                npm                              
@@ -987,11 +988,11 @@ vscode-bicep                                                                  0.
 vscode-jsp                                                                    0.0.3                                 npm                              
 vscode-mdx                                                                    1.8.17                                npm                              
 vulkan-icd-loader                                                             1.4.363.0-1                           alpm                             
-vulkan-intel                                                                  1:26.3.1-2                            alpm                             
-vulkan-mesa-implicit-layers                                                   1:26.3.1-2                            alpm                             
-vulkan-radeon                                                                 1:26.3.1-2                            alpm                             
+vulkan-intel                                                                  1:26.3.1-3                            alpm                             
+vulkan-mesa-implicit-layers                                                   1:26.3.1-3                            alpm                             
+vulkan-radeon                                                                 1:26.3.1-3                            alpm                             
 vulkan-tools                                                                  1.4.363.0-1                           alpm                             
-watchdog                                                                      7.1.0                                 python                           
+watchdog                                                                      7.1.1                                 python                           
 watchfiles                                                                    1.3.0                                 python                           
 wayland                                                                       1.26.0-1                              alpm                             
 wayland-protocols                                                             1.50-1                                alpm                             
@@ -1059,4 +1060,4 @@ yaml                                                                          10
 yarl                                                                          1.25.1                                python                           
 zlib                                                                          1:1.4-1                               alpm                             
 zlib                                                                          2.3.3                                 UnknownPackage                   
-zstd                                                                          1.5.7-3                               alpm                             
+zstd                                                                          1.6.0-1                               alpm                             
